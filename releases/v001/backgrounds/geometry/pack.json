@@ -1,0 +1,67 @@
+{
+  "id": "geometry",
+  "name": "Geometry",
+  "layout": "static",
+  "items": [
+    {
+      "id": "paper-fold",
+      "name": "Paper Fold",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.73
+    },
+    {
+      "id": "prism",
+      "name": "Prism",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.0
+    },
+    {
+      "id": "mod-block",
+      "name": "Mod Block",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 13.18
+    },
+    {
+      "id": "terracotta-tile",
+      "name": "Terracotta Tile",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.69
+    },
+    {
+      "id": "midnight-angles",
+      "name": "Midnight Angles",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 13.87
+    },
+    {
+      "id": "amber-grid",
+      "name": "Amber Grid",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.96
+    },
+    {
+      "id": "lilac-lattice",
+      "name": "Lilac Lattice",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.52
+    },
+    {
+      "id": "ink-mosaic",
+      "name": "Ink Mosaic",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 13.37
+    },
+    {
+      "id": "dotted-glass",
+      "name": "Dotted Glass",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.11
+    },
+    {
+      "id": "peach-chevrons",
+      "name": "Peach Chevrons",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.44
+    }
+  ]
+}

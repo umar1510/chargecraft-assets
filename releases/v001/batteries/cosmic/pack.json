@@ -1,0 +1,89 @@
+{
+  "id": "cosmic",
+  "name": "Cosmic",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "nova",
+      "name": "Nova"
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit"
+    },
+    {
+      "id": "lunar-phase",
+      "name": "Lunar Phase"
+    },
+    {
+      "id": "comet-tail",
+      "name": "Comet Tail"
+    },
+    {
+      "id": "red-dwarf",
+      "name": "Red Dwarf"
+    },
+    {
+      "id": "blue-giant",
+      "name": "Blue Giant"
+    },
+    {
+      "id": "star-cluster",
+      "name": "Star Cluster"
+    },
+    {
+      "id": "milky-way",
+      "name": "Milky Way"
+    },
+    {
+      "id": "solar-flare",
+      "name": "Solar Flare"
+    },
+    {
+      "id": "deep-space",
+      "name": "Deep Space"
+    },
+    {
+      "id": "moon-base",
+      "name": "Moon Base"
+    },
+    {
+      "id": "planet-core",
+      "name": "Planet Core"
+    },
+    {
+      "id": "orbital-dial",
+      "name": "Orbital Dial"
+    },
+    {
+      "id": "eclipse-ring",
+      "name": "Eclipse Ring"
+    },
+    {
+      "id": "launch-tower",
+      "name": "Launch Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "asteroid-shaft",
+      "name": "Asteroid Shaft",
+      "orientation": "vertical"
+    },
+    {
+      "id": "event-horizon",
+      "name": "Event Horizon"
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula"
+    },
+    {
+      "id": "rocket-bay",
+      "name": "Rocket Bay"
+    },
+    {
+      "id": "stardust",
+      "name": "Stardust"
+    }
+  ]
+}

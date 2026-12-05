@@ -1,0 +1,89 @@
+{
+  "id": "essentials",
+  "name": "Essentials",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "classic",
+      "name": "Classic"
+    },
+    {
+      "id": "wide-bar",
+      "name": "Wide Bar"
+    },
+    {
+      "id": "soft-frame",
+      "name": "Soft Frame"
+    },
+    {
+      "id": "compact",
+      "name": "Compact"
+    },
+    {
+      "id": "viewport",
+      "name": "Viewport"
+    },
+    {
+      "id": "twin-cell",
+      "name": "Twin Cell"
+    },
+    {
+      "id": "triple-stack",
+      "name": "Triple Stack"
+    },
+    {
+      "id": "five-cells",
+      "name": "Five Cells"
+    },
+    {
+      "id": "dash-meter",
+      "name": "Dash Meter"
+    },
+    {
+      "id": "split-frame",
+      "name": "Split Frame"
+    },
+    {
+      "id": "charge-capsule",
+      "name": "Charge Capsule"
+    },
+    {
+      "id": "utility-brick",
+      "name": "Utility Brick"
+    },
+    {
+      "id": "round-gauge",
+      "name": "Round Gauge"
+    },
+    {
+      "id": "ring-dial",
+      "name": "Ring Dial"
+    },
+    {
+      "id": "mini-tower",
+      "name": "Mini Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "block-tower",
+      "name": "Block Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "beveled",
+      "name": "Beveled"
+    },
+    {
+      "id": "outline-plus",
+      "name": "Outline Plus"
+    },
+    {
+      "id": "pin-terminal",
+      "name": "Pin Terminal"
+    },
+    {
+      "id": "edge-meter",
+      "name": "Edge Meter"
+    }
+  ]
+}

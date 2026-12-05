@@ -1,0 +1,87 @@
+{
+  "id": "jungle-pals",
+  "name": "Jungle Pals",
+  "layout": "static",
+  "items": [
+    {
+      "id": "capuchin",
+      "name": "Capuchin"
+    },
+    {
+      "id": "chameleon",
+      "name": "Chameleon"
+    },
+    {
+      "id": "cobra",
+      "name": "Cobra"
+    },
+    {
+      "id": "crocodile",
+      "name": "Crocodile"
+    },
+    {
+      "id": "elephant",
+      "name": "Elephant"
+    },
+    {
+      "id": "giraffe",
+      "name": "Giraffe"
+    },
+    {
+      "id": "gorilla",
+      "name": "Gorilla"
+    },
+    {
+      "id": "hippo",
+      "name": "Hippo"
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar"
+    },
+    {
+      "id": "leopard",
+      "name": "Leopard"
+    },
+    {
+      "id": "lion",
+      "name": "Lion"
+    },
+    {
+      "id": "macaw",
+      "name": "Macaw"
+    },
+    {
+      "id": "panda",
+      "name": "Panda"
+    },
+    {
+      "id": "red-panda",
+      "name": "Red Panda"
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino"
+    },
+    {
+      "id": "sloth",
+      "name": "Sloth"
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger"
+    },
+    {
+      "id": "toucan",
+      "name": "Toucan"
+    },
+    {
+      "id": "tree-frog",
+      "name": "Tree Frog"
+    },
+    {
+      "id": "zebra",
+      "name": "Zebra"
+    }
+  ]
+}

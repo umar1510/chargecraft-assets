@@ -1,0 +1,89 @@
+{
+  "id": "metallic",
+  "name": "Metallic",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "brushed-steel",
+      "name": "Brushed Steel"
+    },
+    {
+      "id": "polished-gold",
+      "name": "Polished Gold"
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold"
+    },
+    {
+      "id": "silver-shell",
+      "name": "Silver Shell"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite"
+    },
+    {
+      "id": "chrome-rail",
+      "name": "Chrome Rail"
+    },
+    {
+      "id": "copper-coil",
+      "name": "Copper Coil"
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium"
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze"
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum"
+    },
+    {
+      "id": "alloy",
+      "name": "Alloy"
+    },
+    {
+      "id": "spun-steel",
+      "name": "Spun Steel"
+    },
+    {
+      "id": "copper-dial",
+      "name": "Copper Dial"
+    },
+    {
+      "id": "steel-tower",
+      "name": "Steel Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "brass-cartridge",
+      "name": "Brass Cartridge",
+      "orientation": "vertical"
+    },
+    {
+      "id": "welded-edge",
+      "name": "Welded Edge"
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne"
+    },
+    {
+      "id": "forge-block",
+      "name": "Forge Block"
+    },
+    {
+      "id": "cobalt-alloy",
+      "name": "Cobalt Alloy"
+    }
+  ]
+}

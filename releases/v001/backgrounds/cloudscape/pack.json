@@ -1,0 +1,67 @@
+{
+  "id": "cloudscape",
+  "name": "Cloudscape",
+  "layout": "static",
+  "items": [
+    {
+      "id": "apricot-sky",
+      "name": "Apricot Sky",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.58
+    },
+    {
+      "id": "blue-daybreak",
+      "name": "Blue Daybreak",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.22
+    },
+    {
+      "id": "lilac-horizon",
+      "name": "Lilac Horizon",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.51
+    },
+    {
+      "id": "pastel-thunder",
+      "name": "Pastel Thunder",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 10.61
+    },
+    {
+      "id": "golden-morning",
+      "name": "Golden Morning",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.85
+    },
+    {
+      "id": "quiet-rain",
+      "name": "Quiet Rain",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.63
+    },
+    {
+      "id": "cotton-sunset",
+      "name": "Cotton Sunset",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.03
+    },
+    {
+      "id": "frost-clouds",
+      "name": "Frost Clouds",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.34
+    },
+    {
+      "id": "velvet-dusk",
+      "name": "Velvet Dusk",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 11.25
+    },
+    {
+      "id": "aqua-daydream",
+      "name": "Aqua Daydream",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.38
+    }
+  ]
+}

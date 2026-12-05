@@ -1,0 +1,67 @@
+{
+  "id": "ocean-tide",
+  "name": "Ocean Tide",
+  "layout": "static",
+  "items": [
+    {
+      "id": "sea-glass",
+      "name": "Sea Glass",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.1
+    },
+    {
+      "id": "lagoon",
+      "name": "Lagoon",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 8.02
+    },
+    {
+      "id": "shorebreak",
+      "name": "Shorebreak",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.26
+    },
+    {
+      "id": "tropical-wake",
+      "name": "Tropical Wake",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.47
+    },
+    {
+      "id": "deep-current",
+      "name": "Deep Current",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.67
+    },
+    {
+      "id": "coral-reef",
+      "name": "Coral Reef",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.1
+    },
+    {
+      "id": "northern-surf",
+      "name": "Northern Surf",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.22
+    },
+    {
+      "id": "jade-tide",
+      "name": "Jade Tide",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 8.16
+    },
+    {
+      "id": "sandy-ripple",
+      "name": "Sandy Ripple",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.64
+    },
+    {
+      "id": "blue-hour",
+      "name": "Blue Hour",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 10.0
+    }
+  ]
+}

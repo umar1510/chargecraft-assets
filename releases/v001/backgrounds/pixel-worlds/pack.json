@@ -1,0 +1,67 @@
+{
+  "id": "pixel-worlds",
+  "name": "Pixel Worlds",
+  "layout": "static",
+  "items": [
+    {
+      "id": "save-point",
+      "name": "Save Point",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 7.92
+    },
+    {
+      "id": "mountain-map",
+      "name": "Mountain Map",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.28
+    },
+    {
+      "id": "8-bit-clouds",
+      "name": "8-Bit Clouds",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.11
+    },
+    {
+      "id": "arcade-sunset",
+      "name": "Arcade Sunset",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.86
+    },
+    {
+      "id": "pocket-meadow",
+      "name": "Pocket Meadow",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.31
+    },
+    {
+      "id": "space-blocks",
+      "name": "Space Blocks",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.25
+    },
+    {
+      "id": "candy-pixels",
+      "name": "Candy Pixels",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.56
+    },
+    {
+      "id": "retro-lagoon",
+      "name": "Retro Lagoon",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 6.82
+    },
+    {
+      "id": "bit-garden",
+      "name": "Bit Garden",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.45
+    },
+    {
+      "id": "coin-trail",
+      "name": "Coin Trail",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.75
+    }
+  ]
+}

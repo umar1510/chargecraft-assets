@@ -1,0 +1,87 @@
+{
+  "id": "robots-space",
+  "name": "Robots & Space",
+  "layout": "static",
+  "items": [
+    {
+      "id": "alien",
+      "name": "Alien"
+    },
+    {
+      "id": "antenna-bot",
+      "name": "Antenna Bot"
+    },
+    {
+      "id": "astronaut-cat",
+      "name": "Astronaut Cat"
+    },
+    {
+      "id": "astronaut-dog",
+      "name": "Astronaut Dog"
+    },
+    {
+      "id": "astronaut",
+      "name": "Astronaut"
+    },
+    {
+      "id": "box-bot",
+      "name": "Box Bot"
+    },
+    {
+      "id": "comet",
+      "name": "Comet"
+    },
+    {
+      "id": "deep-space-alien",
+      "name": "Deep Space Alien"
+    },
+    {
+      "id": "flying-saucer",
+      "name": "Flying Saucer"
+    },
+    {
+      "id": "mars-rover",
+      "name": "Mars Rover"
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor"
+    },
+    {
+      "id": "moon",
+      "name": "Moon"
+    },
+    {
+      "id": "orbiting-star",
+      "name": "Orbiting Star"
+    },
+    {
+      "id": "ringed-planet",
+      "name": "Ringed Planet"
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket"
+    },
+    {
+      "id": "satellite",
+      "name": "Satellite"
+    },
+    {
+      "id": "service-droid",
+      "name": "Service Droid"
+    },
+    {
+      "id": "solar-probe",
+      "name": "Solar Probe"
+    },
+    {
+      "id": "space-capsule",
+      "name": "Space Capsule"
+    },
+    {
+      "id": "wheeled-rover",
+      "name": "Wheeled Rover"
+    }
+  ]
+}

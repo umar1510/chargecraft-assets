@@ -1,0 +1,67 @@
+{
+  "id": "neon-circuit",
+  "name": "Neon Circuit",
+  "layout": "static",
+  "items": [
+    {
+      "id": "lime-circuit",
+      "name": "Lime Circuit",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 7.99
+    },
+    {
+      "id": "ultraviolet-bus",
+      "name": "Ultraviolet Bus",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 10.51
+    },
+    {
+      "id": "laser-peach",
+      "name": "Laser Peach",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.63
+    },
+    {
+      "id": "ice-trace",
+      "name": "Ice Trace",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 11.08
+    },
+    {
+      "id": "magenta-link",
+      "name": "Magenta Link",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 12.32
+    },
+    {
+      "id": "cyber-fern",
+      "name": "Cyber Fern",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 7.48
+    },
+    {
+      "id": "voltage-rail",
+      "name": "Voltage Rail",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 8.47
+    },
+    {
+      "id": "pulse-ink",
+      "name": "Pulse Ink",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.69
+    },
+    {
+      "id": "amber-node",
+      "name": "Amber Node",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 11.52
+    },
+    {
+      "id": "blue-router",
+      "name": "Blue Router",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 10.51
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "weather-buddies",
+  "name": "Weather Buddies",
+  "layout": "static",
+  "items": [
+    {
+      "id": "dewdrop",
+      "name": "Dewdrop"
+    },
+    {
+      "id": "drizzle",
+      "name": "Drizzle"
+    },
+    {
+      "id": "dust-devil",
+      "name": "Dust Devil"
+    },
+    {
+      "id": "fog-bank",
+      "name": "Fog Bank"
+    },
+    {
+      "id": "frost-sprite",
+      "name": "Frost Sprite"
+    },
+    {
+      "id": "hail-cloud",
+      "name": "Hail Cloud"
+    },
+    {
+      "id": "heatwave",
+      "name": "Heatwave"
+    },
+    {
+      "id": "icicle",
+      "name": "Icicle"
+    },
+    {
+      "id": "moon-halo",
+      "name": "Moon Halo"
+    },
+    {
+      "id": "rain-cloud",
+      "name": "Rain Cloud"
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow"
+    },
+    {
+      "id": "sleet-cloud",
+      "name": "Sleet Cloud"
+    },
+    {
+      "id": "snow-cloud",
+      "name": "Snow Cloud"
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake"
+    },
+    {
+      "id": "storm-bolt",
+      "name": "Storm Bolt"
+    },
+    {
+      "id": "sun-shower",
+      "name": "Sun Shower"
+    },
+    {
+      "id": "sunbeam",
+      "name": "Sunbeam"
+    },
+    {
+      "id": "thunder-cloud",
+      "name": "Thunder Cloud"
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado"
+    },
+    {
+      "id": "wind-gust",
+      "name": "Wind Gust"
+    }
+  ]
+}

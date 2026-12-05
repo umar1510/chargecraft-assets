@@ -1,1 +1,87 @@
-{}
+{
+  "id": "pets",
+  "name": "Pets",
+  "layout": "static",
+  "items": [
+    {
+      "id": "axolotl",
+      "name": "Axolotl"
+    },
+    {
+      "id": "bearded-dragon",
+      "name": "Bearded Dragon"
+    },
+    {
+      "id": "betta",
+      "name": "Betta"
+    },
+    {
+      "id": "budgie",
+      "name": "Budgie"
+    },
+    {
+      "id": "bunny",
+      "name": "Bunny"
+    },
+    {
+      "id": "canary",
+      "name": "Canary"
+    },
+    {
+      "id": "cat",
+      "name": "Cat"
+    },
+    {
+      "id": "chinchilla",
+      "name": "Chinchilla"
+    },
+    {
+      "id": "cockatiel",
+      "name": "Cockatiel"
+    },
+    {
+      "id": "domestic-rat",
+      "name": "Domestic Rat"
+    },
+    {
+      "id": "ferret",
+      "name": "Ferret"
+    },
+    {
+      "id": "frog",
+      "name": "Frog"
+    },
+    {
+      "id": "guinea-pig",
+      "name": "Guinea Pig"
+    },
+    {
+      "id": "hamster",
+      "name": "Hamster"
+    },
+    {
+      "id": "leopard-gecko",
+      "name": "Leopard Gecko"
+    },
+    {
+      "id": "lovebird",
+      "name": "Lovebird"
+    },
+    {
+      "id": "mouse",
+      "name": "Mouse"
+    },
+    {
+      "id": "puppy",
+      "name": "Puppy"
+    },
+    {
+      "id": "red-eared-slider",
+      "name": "Red Eared Slider"
+    },
+    {
+      "id": "sugar-glider",
+      "name": "Sugar Glider"
+    }
+  ]
+}

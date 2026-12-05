@@ -1,0 +1,67 @@
+{
+  "id": "botanical",
+  "name": "Botanical",
+  "layout": "static",
+  "items": [
+    {
+      "id": "fern-canopy",
+      "name": "Fern Canopy",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.05
+    },
+    {
+      "id": "lemon-grove",
+      "name": "Lemon Grove",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 13.37
+    },
+    {
+      "id": "wildflower-bed",
+      "name": "Wildflower Bed",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.77
+    },
+    {
+      "id": "eucalyptus",
+      "name": "Eucalyptus",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.64
+    },
+    {
+      "id": "rose-garden",
+      "name": "Rose Garden",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.41
+    },
+    {
+      "id": "night-garden",
+      "name": "Night Garden",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.47
+    },
+    {
+      "id": "autumn-orchard",
+      "name": "Autumn Orchard",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.27
+    },
+    {
+      "id": "mint-sprigs",
+      "name": "Mint Sprigs",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 13.29
+    },
+    {
+      "id": "olive-branch",
+      "name": "Olive Branch",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.65
+    },
+    {
+      "id": "bluebell",
+      "name": "Bluebell",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.71
+    }
+  ]
+}

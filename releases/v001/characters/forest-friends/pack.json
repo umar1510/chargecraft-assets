@@ -1,0 +1,87 @@
+{
+  "id": "forest-friends",
+  "name": "Forest Friends",
+  "layout": "static",
+  "items": [
+    {
+      "id": "acorn-scout",
+      "name": "Acorn Scout"
+    },
+    {
+      "id": "badger",
+      "name": "Badger"
+    },
+    {
+      "id": "bear-cub",
+      "name": "Bear Cub"
+    },
+    {
+      "id": "beaver",
+      "name": "Beaver"
+    },
+    {
+      "id": "blue-jay",
+      "name": "Blue Jay"
+    },
+    {
+      "id": "cardinal",
+      "name": "Cardinal"
+    },
+    {
+      "id": "chipmunk",
+      "name": "Chipmunk"
+    },
+    {
+      "id": "fawn",
+      "name": "Fawn"
+    },
+    {
+      "id": "fox",
+      "name": "Fox"
+    },
+    {
+      "id": "hedgehog",
+      "name": "Hedgehog"
+    },
+    {
+      "id": "moose",
+      "name": "Moose"
+    },
+    {
+      "id": "mountain-hare",
+      "name": "Mountain Hare"
+    },
+    {
+      "id": "otter",
+      "name": "Otter"
+    },
+    {
+      "id": "owl",
+      "name": "Owl"
+    },
+    {
+      "id": "raccoon",
+      "name": "Raccoon"
+    },
+    {
+      "id": "robin",
+      "name": "Robin"
+    },
+    {
+      "id": "skunk",
+      "name": "Skunk"
+    },
+    {
+      "id": "snail",
+      "name": "Snail"
+    },
+    {
+      "id": "squirrel",
+      "name": "Squirrel"
+    },
+    {
+      "id": "woodpecker",
+      "name": "Woodpecker"
+    }
+  ]
+}

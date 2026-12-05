@@ -1,0 +1,89 @@
+{
+  "id": "nature",
+  "name": "Nature",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "fern-frond",
+      "name": "Fern Frond"
+    },
+    {
+      "id": "meadow",
+      "name": "Meadow"
+    },
+    {
+      "id": "moss-stone",
+      "name": "Moss Stone"
+    },
+    {
+      "id": "clover",
+      "name": "Clover"
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower"
+    },
+    {
+      "id": "redwood",
+      "name": "Redwood"
+    },
+    {
+      "id": "river-pebble",
+      "name": "River Pebble"
+    },
+    {
+      "id": "lake-moss",
+      "name": "Lake Moss"
+    },
+    {
+      "id": "maple-leaf",
+      "name": "Maple Leaf"
+    },
+    {
+      "id": "wildflower",
+      "name": "Wildflower"
+    },
+    {
+      "id": "waterfall",
+      "name": "Waterfall"
+    },
+    {
+      "id": "mountain-pass",
+      "name": "Mountain Pass"
+    },
+    {
+      "id": "forest-ring",
+      "name": "Forest Ring"
+    },
+    {
+      "id": "raindrop-dial",
+      "name": "Raindrop Dial"
+    },
+    {
+      "id": "ivy-stem",
+      "name": "Ivy Stem",
+      "orientation": "vertical"
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo",
+      "orientation": "vertical"
+    },
+    {
+      "id": "botanical-cell",
+      "name": "Botanical Cell"
+    },
+    {
+      "id": "seed-bank",
+      "name": "Seed Bank"
+    },
+    {
+      "id": "desert-sand",
+      "name": "Desert Sand"
+    },
+    {
+      "id": "tide-pool",
+      "name": "Tide Pool"
+    }
+  ]
+}

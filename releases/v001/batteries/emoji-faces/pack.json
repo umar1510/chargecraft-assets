@@ -1,1 +1,89 @@
-{}
+{
+  "id": "emoji-faces",
+  "name": "Emoji Faces",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "happy",
+      "name": "Happy"
+    },
+    {
+      "id": "wink",
+      "name": "Wink"
+    },
+    {
+      "id": "sleepy",
+      "name": "Sleepy"
+    },
+    {
+      "id": "excited",
+      "name": "Excited"
+    },
+    {
+      "id": "cool",
+      "name": "Cool"
+    },
+    {
+      "id": "surprised",
+      "name": "Surprised"
+    },
+    {
+      "id": "chill",
+      "name": "Chill"
+    },
+    {
+      "id": "giggle",
+      "name": "Giggle"
+    },
+    {
+      "id": "curious",
+      "name": "Curious"
+    },
+    {
+      "id": "determined",
+      "name": "Determined"
+    },
+    {
+      "id": "dizzy",
+      "name": "Dizzy"
+    },
+    {
+      "id": "shy",
+      "name": "Shy"
+    },
+    {
+      "id": "proud",
+      "name": "Proud"
+    },
+    {
+      "id": "sparkle-eyes",
+      "name": "Sparkle Eyes"
+    },
+    {
+      "id": "heart-eyes",
+      "name": "Heart Eyes",
+      "orientation": "vertical"
+    },
+    {
+      "id": "cheeky",
+      "name": "Cheeky",
+      "orientation": "vertical"
+    },
+    {
+      "id": "grumpy",
+      "name": "Grumpy"
+    },
+    {
+      "id": "hopeful",
+      "name": "Hopeful"
+    },
+    {
+      "id": "wide-grin",
+      "name": "Wide Grin"
+    },
+    {
+      "id": "tiny-smile",
+      "name": "Tiny Smile"
+    }
+  ]
+}

@@ -1,1 +1,107 @@
-{}
+{
+  "id": "wifi",
+  "name": "Wi-Fi",
+  "layout": "signal-levels",
+  "items": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "styleId": 1
+    },
+    {
+      "id": "soft",
+      "name": "Soft Round",
+      "styleId": 2
+    },
+    {
+      "id": "bold",
+      "name": "Bold",
+      "styleId": 3
+    },
+    {
+      "id": "square",
+      "name": "Sharp Edge",
+      "styleId": 4
+    },
+    {
+      "id": "solid",
+      "name": "Solid",
+      "styleId": 5
+    },
+    {
+      "id": "mini",
+      "name": "Compact",
+      "styleId": 6
+    },
+    {
+      "id": "duotone",
+      "name": "Duotone",
+      "styleId": 7
+    },
+    {
+      "id": "pixel",
+      "name": "Pixel",
+      "styleId": 8
+    },
+    {
+      "id": "wide",
+      "name": "Wide",
+      "styleId": 9
+    },
+    {
+      "id": "split",
+      "name": "Split",
+      "styleId": 10
+    },
+    {
+      "id": "track",
+      "name": "Underline",
+      "styleId": 11
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "styleId": 12
+    },
+    {
+      "id": "round-badge",
+      "name": "Round Badge",
+      "styleId": 13
+    },
+    {
+      "id": "soft-tile",
+      "name": "Soft Tile",
+      "styleId": 14
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "styleId": 15
+    },
+    {
+      "id": "hex",
+      "name": "Hex Badge",
+      "styleId": 16
+    },
+    {
+      "id": "inverse",
+      "name": "Inverse",
+      "styleId": 17
+    },
+    {
+      "id": "double",
+      "name": "Double Line",
+      "styleId": 18
+    },
+    {
+      "id": "corners",
+      "name": "Corner Frame",
+      "styleId": 19
+    },
+    {
+      "id": "tab",
+      "name": "Capsule",
+      "styleId": 20
+    }
+  ]
+}

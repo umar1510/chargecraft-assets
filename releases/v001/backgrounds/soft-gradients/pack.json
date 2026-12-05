@@ -1,0 +1,67 @@
+{
+  "id": "soft-gradients",
+  "name": "Soft Gradients",
+  "layout": "static",
+  "items": [
+    {
+      "id": "peach-haze",
+      "name": "Peach Haze",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.44
+    },
+    {
+      "id": "lavender-wash",
+      "name": "Lavender Wash",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.57
+    },
+    {
+      "id": "matcha-milk",
+      "name": "Matcha Milk",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.46
+    },
+    {
+      "id": "ocean-mist",
+      "name": "Ocean Mist",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.13
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.36
+    },
+    {
+      "id": "honey-silk",
+      "name": "Honey Silk",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.32
+    },
+    {
+      "id": "berry-velvet",
+      "name": "Berry Velvet",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 12.48
+    },
+    {
+      "id": "pearl-blue",
+      "name": "Pearl Blue",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.7
+    },
+    {
+      "id": "evening-plum",
+      "name": "Evening Plum",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 12.42
+    },
+    {
+      "id": "lime-sorbet",
+      "name": "Lime Sorbet",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.86
+    }
+  ]
+}

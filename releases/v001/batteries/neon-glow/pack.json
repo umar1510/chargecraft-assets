@@ -1,0 +1,89 @@
+{
+  "id": "neon-glow",
+  "name": "Neon Glow",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "electric-lime",
+      "name": "Electric Lime"
+    },
+    {
+      "id": "hotwire",
+      "name": "Hotwire"
+    },
+    {
+      "id": "ultraviolet",
+      "name": "Ultraviolet"
+    },
+    {
+      "id": "ice-circuit",
+      "name": "Ice Circuit"
+    },
+    {
+      "id": "acid-loop",
+      "name": "Acid Loop"
+    },
+    {
+      "id": "magenta-pulse",
+      "name": "Magenta Pulse"
+    },
+    {
+      "id": "cyber-mint",
+      "name": "Cyber Mint"
+    },
+    {
+      "id": "laser-amber",
+      "name": "Laser Amber"
+    },
+    {
+      "id": "blue-reactor",
+      "name": "Blue Reactor"
+    },
+    {
+      "id": "afterglow",
+      "name": "Afterglow"
+    },
+    {
+      "id": "night-circuit",
+      "name": "Night Circuit"
+    },
+    {
+      "id": "night-signal",
+      "name": "Night Signal"
+    },
+    {
+      "id": "radial-pulse",
+      "name": "Radial Pulse"
+    },
+    {
+      "id": "halo-ring",
+      "name": "Halo Ring"
+    },
+    {
+      "id": "glow-tower",
+      "name": "Glow Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "neon-ladder",
+      "name": "Neon Ladder",
+      "orientation": "vertical"
+    },
+    {
+      "id": "plasma-cell",
+      "name": "Plasma Cell"
+    },
+    {
+      "id": "aurora-trace",
+      "name": "Aurora Trace"
+    },
+    {
+      "id": "soft-neon",
+      "name": "Soft Neon"
+    },
+    {
+      "id": "terminal-green",
+      "name": "Terminal Green"
+    }
+  ]
+}

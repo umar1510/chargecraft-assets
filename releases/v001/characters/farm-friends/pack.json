@@ -1,0 +1,87 @@
+{
+  "id": "farm-friends",
+  "name": "Farm Friends",
+  "layout": "static",
+  "items": [
+    {
+      "id": "alpaca",
+      "name": "Alpaca"
+    },
+    {
+      "id": "barn-cat",
+      "name": "Barn Cat"
+    },
+    {
+      "id": "calf",
+      "name": "Calf"
+    },
+    {
+      "id": "chick",
+      "name": "Chick"
+    },
+    {
+      "id": "donkey",
+      "name": "Donkey"
+    },
+    {
+      "id": "duckling-in-egg",
+      "name": "Duckling In Egg"
+    },
+    {
+      "id": "duckling",
+      "name": "Duckling"
+    },
+    {
+      "id": "farm-mouse",
+      "name": "Farm Mouse"
+    },
+    {
+      "id": "goat",
+      "name": "Goat"
+    },
+    {
+      "id": "goose",
+      "name": "Goose"
+    },
+    {
+      "id": "hen",
+      "name": "Hen"
+    },
+    {
+      "id": "highland-cow",
+      "name": "Highland Cow"
+    },
+    {
+      "id": "horse",
+      "name": "Horse"
+    },
+    {
+      "id": "lamb",
+      "name": "Lamb"
+    },
+    {
+      "id": "mallard",
+      "name": "Mallard"
+    },
+    {
+      "id": "piglet",
+      "name": "Piglet"
+    },
+    {
+      "id": "pony",
+      "name": "Pony"
+    },
+    {
+      "id": "rooster",
+      "name": "Rooster"
+    },
+    {
+      "id": "sheepdog",
+      "name": "Sheepdog"
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey"
+    }
+  ]
+}

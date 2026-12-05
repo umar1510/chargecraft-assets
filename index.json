@@ -1,1 +1,349 @@
-{}
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "release": "v001",
+  "packDirectory": "releases/{release}/{kind}/{packId}",
+  "packFile": "pack.json",
+  "coverFile": "cover.webp",
+  "layouts": {
+    "static": {
+      "image": "{itemId}.png"
+    },
+    "battery-deciles": {
+      "image": "{itemId}/{stateFile}",
+      "stateFiles": {
+        "0": "zero.png",
+        "10": "ten.png",
+        "20": "twenty.png",
+        "30": "thirty.png",
+        "40": "forty.png",
+        "50": "fifty.png",
+        "60": "sixty.png",
+        "70": "seventy.png",
+        "80": "eighty.png",
+        "90": "ninety.png",
+        "100": "hundred.png"
+      },
+      "step": 10,
+      "rounding": "floor",
+      "previewLevel": 100
+    },
+    "signal-levels": {
+      "image": "{itemId}/{level}.png",
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "previewLevel": 4
+    }
+  },
+  "packs": [
+    {
+      "kind": "characters",
+      "id": "pets",
+      "name": "Pets",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "little-monsters",
+      "name": "Little Monsters",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "robots-space",
+      "name": "Robots & Space",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "food-friends",
+      "name": "Food Friends",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "forest-friends",
+      "name": "Forest Friends",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "ocean-buddies",
+      "name": "Ocean Buddies",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "farm-friends",
+      "name": "Farm Friends",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "jungle-pals",
+      "name": "Jungle Pals",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "prehistoric",
+      "name": "Prehistoric",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "fantasy-folk",
+      "name": "Fantasy Folk",
+      "count": 20
+    },
+    {
+      "kind": "characters",
+      "id": "weather-buddies",
+      "name": "Weather Buddies",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "essentials",
+      "name": "Essentials",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "emoji-faces",
+      "name": "Emoji Faces",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "pixel-arcade",
+      "name": "Pixel Arcade",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "neon-glow",
+      "name": "Neon Glow",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "candy",
+      "name": "Candy",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "nature",
+      "name": "Nature",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "cosmic",
+      "name": "Cosmic",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "metallic",
+      "name": "Metallic",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "monochrome",
+      "name": "Monochrome",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "patterns",
+      "name": "Patterns",
+      "count": 20
+    },
+    {
+      "kind": "batteries",
+      "id": "energy",
+      "name": "Energy",
+      "count": 20
+    },
+    {
+      "kind": "status-icons",
+      "id": "wifi",
+      "name": "Wi-Fi",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "hotspot",
+      "name": "Hotspot",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "airplane-mode",
+      "name": "Airplane mode",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "alarm",
+      "name": "Alarm",
+      "count": 20,
+      "group": "Sound & focus"
+    },
+    {
+      "kind": "status-icons",
+      "id": "bluetooth",
+      "name": "Bluetooth",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "cellular-signal",
+      "name": "Cellular signal",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "mobile-data",
+      "name": "Mobile data",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "charging",
+      "name": "Charging",
+      "count": 20,
+      "group": "Device"
+    },
+    {
+      "kind": "status-icons",
+      "id": "ringer",
+      "name": "Ringer",
+      "count": 20,
+      "group": "Sound & focus"
+    },
+    {
+      "kind": "status-icons",
+      "id": "vibration",
+      "name": "Vibration",
+      "count": 20,
+      "group": "Sound & focus"
+    },
+    {
+      "kind": "status-icons",
+      "id": "do-not-disturb",
+      "name": "Do Not Disturb",
+      "count": 20,
+      "group": "Sound & focus"
+    },
+    {
+      "kind": "status-icons",
+      "id": "location",
+      "name": "Location",
+      "count": 20,
+      "group": "Device"
+    },
+    {
+      "kind": "status-icons",
+      "id": "vpn",
+      "name": "VPN",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "status-icons",
+      "id": "headphones",
+      "name": "Headphones",
+      "count": 20,
+      "group": "Sound & focus"
+    },
+    {
+      "kind": "status-icons",
+      "id": "data-saver",
+      "name": "Data Saver",
+      "count": 20,
+      "group": "Device"
+    },
+    {
+      "kind": "status-icons",
+      "id": "nfc",
+      "name": "NFC",
+      "count": 20,
+      "group": "Connectivity"
+    },
+    {
+      "kind": "backgrounds",
+      "id": "soft-gradients",
+      "name": "Soft Gradients",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "night-sky",
+      "name": "Night Sky",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "botanical",
+      "name": "Botanical",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "ocean-tide",
+      "name": "Ocean Tide",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "candy-shop",
+      "name": "Candy Shop",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "geometry",
+      "name": "Geometry",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "pixel-worlds",
+      "name": "Pixel Worlds",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "neon-circuit",
+      "name": "Neon Circuit",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "cloudscape",
+      "name": "Cloudscape",
+      "count": 10
+    },
+    {
+      "kind": "backgrounds",
+      "id": "metalworks",
+      "name": "Metalworks",
+      "count": 10
+    }
+  ]
+}

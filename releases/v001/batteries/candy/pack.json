@@ -1,0 +1,89 @@
+{
+  "id": "candy",
+  "name": "Candy",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "strawberry-chew",
+      "name": "Strawberry Chew"
+    },
+    {
+      "id": "lemon-drop",
+      "name": "Lemon Drop"
+    },
+    {
+      "id": "mint-cream",
+      "name": "Mint Cream"
+    },
+    {
+      "id": "grape-jelly",
+      "name": "Grape Jelly"
+    },
+    {
+      "id": "blue-raspberry",
+      "name": "Blue Raspberry"
+    },
+    {
+      "id": "peach-fizz",
+      "name": "Peach Fizz"
+    },
+    {
+      "id": "melon-pop",
+      "name": "Melon Pop"
+    },
+    {
+      "id": "cherry-ribbon",
+      "name": "Cherry Ribbon"
+    },
+    {
+      "id": "vanilla-bean",
+      "name": "Vanilla Bean"
+    },
+    {
+      "id": "licorice",
+      "name": "Licorice"
+    },
+    {
+      "id": "bubble-gum",
+      "name": "Bubble Gum"
+    },
+    {
+      "id": "candy-floss",
+      "name": "Candy Floss"
+    },
+    {
+      "id": "marshmallow",
+      "name": "Marshmallow"
+    },
+    {
+      "id": "lollipop-loop",
+      "name": "Lollipop Loop"
+    },
+    {
+      "id": "polka-pop",
+      "name": "Polka Pop",
+      "orientation": "vertical"
+    },
+    {
+      "id": "sugar-stick",
+      "name": "Sugar Stick",
+      "orientation": "vertical"
+    },
+    {
+      "id": "honey-taffy",
+      "name": "Honey Taffy"
+    },
+    {
+      "id": "sprinkle-bar",
+      "name": "Sprinkle Bar"
+    },
+    {
+      "id": "cola-cube",
+      "name": "Cola Cube"
+    },
+    {
+      "id": "cream-soda",
+      "name": "Cream Soda"
+    }
+  ]
+}

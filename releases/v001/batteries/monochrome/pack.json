@@ -1,0 +1,89 @@
+{
+  "id": "monochrome",
+  "name": "Monochrome",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "ink-outline",
+      "name": "Ink Outline"
+    },
+    {
+      "id": "paper-frame",
+      "name": "Paper Frame"
+    },
+    {
+      "id": "slate-split",
+      "name": "Slate Split"
+    },
+    {
+      "id": "pearl-solid",
+      "name": "Pearl Solid"
+    },
+    {
+      "id": "carbon-panel",
+      "name": "Carbon Panel"
+    },
+    {
+      "id": "frost-cells",
+      "name": "Frost Cells"
+    },
+    {
+      "id": "fog-triple",
+      "name": "Fog Triple"
+    },
+    {
+      "id": "white-dashes",
+      "name": "White Dashes"
+    },
+    {
+      "id": "soft-gray",
+      "name": "Soft Gray"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight"
+    },
+    {
+      "id": "ink-capsule",
+      "name": "Ink Capsule"
+    },
+    {
+      "id": "chalk-block",
+      "name": "Chalk Block"
+    },
+    {
+      "id": "gray-dial",
+      "name": "Gray Dial"
+    },
+    {
+      "id": "mono-loop",
+      "name": "Mono Loop"
+    },
+    {
+      "id": "carbon-tower",
+      "name": "Carbon Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "frost-tower",
+      "name": "Frost Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian"
+    },
+    {
+      "id": "blueprint-ink",
+      "name": "Blueprint Ink"
+    },
+    {
+      "id": "stone-terminal",
+      "name": "Stone Terminal"
+    },
+    {
+      "id": "charcoal-edge",
+      "name": "Charcoal Edge"
+    }
+  ]
+}

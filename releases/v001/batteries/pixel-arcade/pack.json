@@ -1,0 +1,89 @@
+{
+  "id": "pixel-arcade",
+  "name": "Pixel Arcade",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "arcade-start",
+      "name": "Arcade Start"
+    },
+    {
+      "id": "bit-brick",
+      "name": "Bit Brick"
+    },
+    {
+      "id": "pixel-cells",
+      "name": "Pixel Cells"
+    },
+    {
+      "id": "level-up",
+      "name": "Level Up"
+    },
+    {
+      "id": "combo-chain",
+      "name": "Combo Chain"
+    },
+    {
+      "id": "health-bar",
+      "name": "Health Bar"
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory"
+    },
+    {
+      "id": "pixel-pulse",
+      "name": "Pixel Pulse"
+    },
+    {
+      "id": "game-cartridge",
+      "name": "Game Cartridge"
+    },
+    {
+      "id": "dot-grid",
+      "name": "Dot Grid"
+    },
+    {
+      "id": "8-bit-mint",
+      "name": "8-Bit Mint"
+    },
+    {
+      "id": "score-board",
+      "name": "Score Board"
+    },
+    {
+      "id": "power-tower",
+      "name": "Power Tower"
+    },
+    {
+      "id": "pixel-token",
+      "name": "Pixel Token"
+    },
+    {
+      "id": "retro-rail",
+      "name": "Retro Rail",
+      "orientation": "vertical"
+    },
+    {
+      "id": "bit-blaster",
+      "name": "Bit Blaster",
+      "orientation": "vertical"
+    },
+    {
+      "id": "pocket-console",
+      "name": "Pocket Console"
+    },
+    {
+      "id": "extra-life",
+      "name": "Extra Life"
+    },
+    {
+      "id": "high-score",
+      "name": "High Score"
+    },
+    {
+      "id": "boss-meter",
+      "name": "Boss Meter"
+    }
+  ]
+}

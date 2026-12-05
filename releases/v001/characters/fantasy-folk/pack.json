@@ -1,0 +1,87 @@
+{
+  "id": "fantasy-folk",
+  "name": "Fantasy Folk",
+  "layout": "static",
+  "items": [
+    {
+      "id": "crystal-spirit",
+      "name": "Crystal Spirit"
+    },
+    {
+      "id": "dragon",
+      "name": "Dragon"
+    },
+    {
+      "id": "fairy",
+      "name": "Fairy"
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin"
+    },
+    {
+      "id": "golem",
+      "name": "Golem"
+    },
+    {
+      "id": "griffin",
+      "name": "Griffin"
+    },
+    {
+      "id": "jackalope",
+      "name": "Jackalope"
+    },
+    {
+      "id": "kelpie",
+      "name": "Kelpie"
+    },
+    {
+      "id": "knight",
+      "name": "Knight"
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid"
+    },
+    {
+      "id": "moon-rabbit",
+      "name": "Moon Rabbit"
+    },
+    {
+      "id": "mushroom-sprite",
+      "name": "Mushroom Sprite"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix"
+    },
+    {
+      "id": "treant",
+      "name": "Treant"
+    },
+    {
+      "id": "troll",
+      "name": "Troll"
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorn"
+    },
+    {
+      "id": "will-o-wisp",
+      "name": "Will O Wisp"
+    },
+    {
+      "id": "witch",
+      "name": "Witch"
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard"
+    },
+    {
+      "id": "woodland-elf",
+      "name": "Woodland Elf"
+    }
+  ]
+}

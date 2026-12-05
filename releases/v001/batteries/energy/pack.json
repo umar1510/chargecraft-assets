@@ -1,0 +1,89 @@
+{
+  "id": "energy",
+  "name": "Energy",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "quick-charge",
+      "name": "Quick Charge"
+    },
+    {
+      "id": "yellow-bolt",
+      "name": "Yellow Bolt"
+    },
+    {
+      "id": "power-surge",
+      "name": "Power Surge"
+    },
+    {
+      "id": "voltage",
+      "name": "Voltage"
+    },
+    {
+      "id": "lime-flash",
+      "name": "Lime Flash"
+    },
+    {
+      "id": "rapid-cells",
+      "name": "Rapid Cells"
+    },
+    {
+      "id": "live-wire",
+      "name": "Live Wire"
+    },
+    {
+      "id": "power-relay",
+      "name": "Power Relay"
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder"
+    },
+    {
+      "id": "current",
+      "name": "Current"
+    },
+    {
+      "id": "pulse-capsule",
+      "name": "Pulse Capsule"
+    },
+    {
+      "id": "signal-brick",
+      "name": "Signal Brick"
+    },
+    {
+      "id": "power-core",
+      "name": "Power Core"
+    },
+    {
+      "id": "charge-ring",
+      "name": "Charge Ring"
+    },
+    {
+      "id": "flash-tower",
+      "name": "Flash Tower",
+      "orientation": "vertical"
+    },
+    {
+      "id": "reactor-stack",
+      "name": "Reactor Stack",
+      "orientation": "vertical"
+    },
+    {
+      "id": "static-spark",
+      "name": "Static Spark"
+    },
+    {
+      "id": "power-beam",
+      "name": "Power Beam"
+    },
+    {
+      "id": "overdrive",
+      "name": "Overdrive"
+    },
+    {
+      "id": "final-boost",
+      "name": "Final Boost"
+    }
+  ]
+}

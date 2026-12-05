@@ -1,1 +1,67 @@
-{}
+{
+  "id": "night-sky",
+  "name": "Night Sky",
+  "layout": "static",
+  "items": [
+    {
+      "id": "indigo-stars",
+      "name": "Indigo Stars",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 11.58
+    },
+    {
+      "id": "blush-moon",
+      "name": "Blush Moon",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 13.45
+    },
+    {
+      "id": "north-lights",
+      "name": "North Lights",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 10.91
+    },
+    {
+      "id": "meteor-shower",
+      "name": "Meteor Shower",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 13.17
+    },
+    {
+      "id": "crescent-drift",
+      "name": "Crescent Drift",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 11.97
+    },
+    {
+      "id": "quiet-galaxy",
+      "name": "Quiet Galaxy",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 11.39
+    },
+    {
+      "id": "polar-night",
+      "name": "Polar Night",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 10.18
+    },
+    {
+      "id": "solar-dust",
+      "name": "Solar Dust",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.38
+    },
+    {
+      "id": "lunar-ink",
+      "name": "Lunar Ink",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 9.71
+    },
+    {
+      "id": "violet-orbit",
+      "name": "Violet Orbit",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 12.7
+    }
+  ]
+}

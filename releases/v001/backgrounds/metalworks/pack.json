@@ -1,0 +1,67 @@
+{
+  "id": "metalworks",
+  "name": "Metalworks",
+  "layout": "static",
+  "items": [
+    {
+      "id": "brushed-silver",
+      "name": "Brushed Silver",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.28
+    },
+    {
+      "id": "champagne-alloy",
+      "name": "Champagne Alloy",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.81
+    },
+    {
+      "id": "copper-plate",
+      "name": "Copper Plate",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 8.85
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 7.48
+    },
+    {
+      "id": "titanium-blue",
+      "name": "Titanium Blue",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.12
+    },
+    {
+      "id": "pewter",
+      "name": "Pewter",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 9.71
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 9.85
+    },
+    {
+      "id": "black-chrome",
+      "name": "Black Chrome",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 8.96
+    },
+    {
+      "id": "burnished-bronze",
+      "name": "Burnished Bronze",
+      "recommendedForeground": "#FFF9F5",
+      "minimumEdgeContrast": 7.31
+    },
+    {
+      "id": "soft-platinum",
+      "name": "Soft Platinum",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.16
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "patterns",
+  "name": "Patterns",
+  "layout": "battery-deciles",
+  "items": [
+    {
+      "id": "diagonal-stripe",
+      "name": "Diagonal Stripe"
+    },
+    {
+      "id": "checkerboard",
+      "name": "Checkerboard"
+    },
+    {
+      "id": "dot-matrix",
+      "name": "Dot Matrix"
+    },
+    {
+      "id": "pinstripe",
+      "name": "Pinstripe"
+    },
+    {
+      "id": "chevron",
+      "name": "Chevron"
+    },
+    {
+      "id": "herringbone",
+      "name": "Herringbone"
+    },
+    {
+      "id": "confetti",
+      "name": "Confetti"
+    },
+    {
+      "id": "crosshatch",
+      "name": "Crosshatch"
+    },
+    {
+      "id": "scallop",
+      "name": "Scallop"
+    },
+    {
+      "id": "honeycomb",
+      "name": "Honeycomb"
+    },
+    {
+      "id": "wave-tile",
+      "name": "Wave Tile"
+    },
+    {
+      "id": "grid-paper",
+      "name": "Grid Paper"
+    },
+    {
+      "id": "sunburst",
+      "name": "Sunburst"
+    },
+    {
+      "id": "spiral-ring",
+      "name": "Spiral Ring"
+    },
+    {
+      "id": "ladder-stripe",
+      "name": "Ladder Stripe",
+      "orientation": "vertical"
+    },
+    {
+      "id": "column-blocks",
+      "name": "Column Blocks",
+      "orientation": "vertical"
+    },
+    {
+      "id": "zigzag",
+      "name": "Zigzag"
+    },
+    {
+      "id": "windowpane",
+      "name": "Windowpane"
+    },
+    {
+      "id": "stipple",
+      "name": "Stipple"
+    },
+    {
+      "id": "diamond-weave",
+      "name": "Diamond Weave"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "food-friends",
+  "name": "Food Friends",
+  "layout": "static",
+  "items": [
+    {
+      "id": "avocado",
+      "name": "Avocado"
+    },
+    {
+      "id": "bubble-tea",
+      "name": "Bubble Tea"
+    },
+    {
+      "id": "burger",
+      "name": "Burger"
+    },
+    {
+      "id": "cheese-cube",
+      "name": "Cheese Cube"
+    },
+    {
+      "id": "cherry-pair",
+      "name": "Cherry Pair"
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant"
+    },
+    {
+      "id": "cupcake",
+      "name": "Cupcake"
+    },
+    {
+      "id": "donut",
+      "name": "Donut"
+    },
+    {
+      "id": "dumpling",
+      "name": "Dumpling"
+    },
+    {
+      "id": "egg",
+      "name": "Egg"
+    },
+    {
+      "id": "ice-cream-cone",
+      "name": "Ice Cream Cone"
+    },
+    {
+      "id": "milk-carton",
+      "name": "Milk Carton"
+    },
+    {
+      "id": "pancake-stack",
+      "name": "Pancake Stack"
+    },
+    {
+      "id": "peach",
+      "name": "Peach"
+    },
+    {
+      "id": "pizza-slice",
+      "name": "Pizza Slice"
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn"
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry"
+    },
+    {
+      "id": "sushi-roll",
+      "name": "Sushi Roll"
+    },
+    {
+      "id": "taco",
+      "name": "Taco"
+    },
+    {
+      "id": "toast",
+      "name": "Toast"
+    }
+  ]
+}

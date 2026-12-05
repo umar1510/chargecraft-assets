@@ -1,0 +1,87 @@
+{
+  "id": "little-monsters",
+  "name": "Little Monsters",
+  "layout": "static",
+  "items": [
+    {
+      "id": "blob-with-boots",
+      "name": "Blob With Boots"
+    },
+    {
+      "id": "boogey-box",
+      "name": "Boogey Box"
+    },
+    {
+      "id": "cave-critter",
+      "name": "Cave Critter"
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops"
+    },
+    {
+      "id": "eyeball-spider",
+      "name": "Eyeball Spider"
+    },
+    {
+      "id": "eyestalk-slug",
+      "name": "Eyestalk Slug"
+    },
+    {
+      "id": "fangball",
+      "name": "Fangball"
+    },
+    {
+      "id": "flame-imp",
+      "name": "Flame Imp"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost"
+    },
+    {
+      "id": "horned-gremlin",
+      "name": "Horned Gremlin"
+    },
+    {
+      "id": "little-yeti",
+      "name": "Little Yeti"
+    },
+    {
+      "id": "lollipop-ghoul",
+      "name": "Lollipop Ghoul"
+    },
+    {
+      "id": "mini-kraken",
+      "name": "Mini Kraken"
+    },
+    {
+      "id": "mummy",
+      "name": "Mummy"
+    },
+    {
+      "id": "puddle-phantom",
+      "name": "Puddle Phantom"
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "id": "slime",
+      "name": "Slime"
+    },
+    {
+      "id": "tentacle-imp",
+      "name": "Tentacle Imp"
+    },
+    {
+      "id": "tiny-zombie",
+      "name": "Tiny Zombie"
+    },
+    {
+      "id": "vampire-bat",
+      "name": "Vampire Bat"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "candy-shop",
+  "name": "Candy Shop",
+  "layout": "static",
+  "items": [
+    {
+      "id": "strawberry-swirl",
+      "name": "Strawberry Swirl",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.24
+    },
+    {
+      "id": "gummy-lime",
+      "name": "Gummy Lime",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.9
+    },
+    {
+      "id": "peach-rings",
+      "name": "Peach Rings",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.14
+    },
+    {
+      "id": "berry-bonbon",
+      "name": "Berry Bonbon",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.57
+    },
+    {
+      "id": "bubblegum-twist",
+      "name": "Bubblegum Twist",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.07
+    },
+    {
+      "id": "lemon-fizz",
+      "name": "Lemon Fizz",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.31
+    },
+    {
+      "id": "mint-chip",
+      "name": "Mint Chip",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.63
+    },
+    {
+      "id": "iced-soda",
+      "name": "Iced Soda",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 11.8
+    },
+    {
+      "id": "cherry-ribbon",
+      "name": "Cherry Ribbon",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 10.15
+    },
+    {
+      "id": "vanilla-confetti",
+      "name": "Vanilla Confetti",
+      "recommendedForeground": "#231B2A",
+      "minimumEdgeContrast": 12.45
+    }
+  ]
+}

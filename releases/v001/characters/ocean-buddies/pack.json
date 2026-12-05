@@ -1,0 +1,87 @@
+{
+  "id": "ocean-buddies",
+  "name": "Ocean Buddies",
+  "layout": "static",
+  "items": [
+    {
+      "id": "blue-tang",
+      "name": "Blue Tang"
+    },
+    {
+      "id": "clownfish",
+      "name": "Clownfish"
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin"
+    },
+    {
+      "id": "hermit-crab",
+      "name": "Hermit Crab"
+    },
+    {
+      "id": "jellyfish",
+      "name": "Jellyfish"
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster"
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal"
+    },
+    {
+      "id": "octopus",
+      "name": "Octopus"
+    },
+    {
+      "id": "orca",
+      "name": "Orca"
+    },
+    {
+      "id": "oyster",
+      "name": "Oyster"
+    },
+    {
+      "id": "pufferfish",
+      "name": "Pufferfish"
+    },
+    {
+      "id": "sea-slug",
+      "name": "Sea Slug"
+    },
+    {
+      "id": "sea-urchin",
+      "name": "Sea Urchin"
+    },
+    {
+      "id": "seahorse",
+      "name": "Seahorse"
+    },
+    {
+      "id": "seal",
+      "name": "Seal"
+    },
+    {
+      "id": "shark",
+      "name": "Shark"
+    },
+    {
+      "id": "starfish",
+      "name": "Starfish"
+    },
+    {
+      "id": "stingray",
+      "name": "Stingray"
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle"
+    },
+    {
+      "id": "whale",
+      "name": "Whale"
+    }
+  ]
+}
