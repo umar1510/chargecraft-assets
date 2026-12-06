@@ -1,9 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "release": "v001",
   "defaults": {
-    "statusIcons": ["wifi", "cellular-signal", "bluetooth", "charging"],
+    "statusIcons": [
+      "wifi",
+      "cellular-signal",
+      "bluetooth",
+      "charging"
+    ],
     "clockFont": "System",
     "textColor": "auto"
   },
@@ -160,6 +165,340 @@
       "battery": "energy/lime-flash",
       "background": "geometry/midnight-angles",
       "statusIconStyle": "bold",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "puppy-love",
+      "name": "Puppy Love",
+      "description": "A puppy with heart eyes on rose quartz.",
+      "character": "pets/puppy",
+      "battery": "emoji-faces/heart-eyes",
+      "background": "soft-gradients/rose-quartz",
+      "statusIconStyle": "soft-tile",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "bunny-meadow",
+      "name": "Bunny Meadow",
+      "description": "A bunny hopping through a wildflower bed.",
+      "character": "pets/bunny",
+      "battery": "nature/wildflower",
+      "background": "botanical/wildflower-bed",
+      "statusIconStyle": "soft",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "hamster-snack",
+      "name": "Hamster Snack",
+      "description": "A hamster with honey taffy on silky gold.",
+      "character": "pets/hamster",
+      "battery": "candy/honey-taffy",
+      "background": "soft-gradients/honey-silk",
+      "statusIconStyle": "tab"
+    },
+    {
+      "id": "axolotl-lagoon",
+      "name": "Axolotl Lagoon",
+      "description": "A smiling axolotl in a minty lagoon.",
+      "character": "pets/axolotl",
+      "battery": "neon-glow/cyber-mint",
+      "background": "ocean-tide/lagoon",
+      "statusIconStyle": "duotone",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "snow-day",
+      "name": "Snow Day",
+      "description": "A little yeti among frosty clouds.",
+      "character": "little-monsters/little-yeti",
+      "battery": "monochrome/frost-tower",
+      "background": "cloudscape/frost-clouds",
+      "statusIconStyle": "mini"
+    },
+    {
+      "id": "slime-lab",
+      "name": "Slime Lab",
+      "description": "Green slime and acid glow on a circuit.",
+      "character": "little-monsters/slime",
+      "battery": "neon-glow/acid-loop",
+      "background": "neon-circuit/cyber-fern",
+      "statusIconStyle": "hex",
+      "clockFont": "Mono"
+    },
+    {
+      "id": "monster-arcade",
+      "name": "Monster Arcade",
+      "description": "A cyclops chasing extra lives in space.",
+      "character": "little-monsters/cyclops",
+      "battery": "pixel-arcade/extra-life",
+      "background": "pixel-worlds/space-blocks",
+      "statusIconStyle": "pixel",
+      "clockFont": "Mono"
+    },
+    {
+      "id": "skeleton-crew",
+      "name": "Skeleton Crew",
+      "description": "Bones and ink for a crisp dark look.",
+      "character": "little-monsters/skeleton",
+      "battery": "monochrome/ink-outline",
+      "background": "geometry/ink-mosaic",
+      "statusIconStyle": "inverse",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "moon-mission",
+      "name": "Moon Mission",
+      "description": "A trip to the moon through a crescent sky.",
+      "character": "robots-space/moon",
+      "battery": "cosmic/lunar-phase",
+      "background": "night-sky/crescent-drift",
+      "statusIconStyle": "halo",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "red-planet",
+      "name": "Red Planet",
+      "description": "A rover exploring dusty red skies.",
+      "character": "robots-space/mars-rover",
+      "battery": "cosmic/red-dwarf",
+      "background": "night-sky/solar-dust",
+      "statusIconStyle": "bold",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "ufo-signal",
+      "name": "UFO Signal",
+      "description": "A flying saucer sending ultraviolet pulses.",
+      "character": "robots-space/flying-saucer",
+      "battery": "neon-glow/radial-pulse",
+      "background": "neon-circuit/ultraviolet-bus",
+      "statusIconStyle": "double",
+      "clockFont": "Mono"
+    },
+    {
+      "id": "pizza-party",
+      "name": "Pizza Party",
+      "description": "Pizza, checkerboard and cherry red.",
+      "character": "food-friends/pizza-slice",
+      "battery": "patterns/checkerboard",
+      "background": "candy-shop/cherry-ribbon",
+      "statusIconStyle": "bold",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "boba-break",
+      "name": "Boba Break",
+      "description": "Bubble tea on a lavender wash.",
+      "character": "food-friends/bubble-tea",
+      "battery": "candy/grape-jelly",
+      "background": "soft-gradients/lavender-wash",
+      "statusIconStyle": "split"
+    },
+    {
+      "id": "sushi-night",
+      "name": "Sushi Night",
+      "description": "Sushi on sleek black chrome.",
+      "character": "food-friends/sushi-roll",
+      "battery": "metallic/graphite",
+      "background": "metalworks/black-chrome",
+      "statusIconStyle": "square",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "breakfast-club",
+      "name": "Breakfast Club",
+      "description": "Pancakes under an apricot morning sky.",
+      "character": "food-friends/pancake-stack",
+      "battery": "candy/vanilla-bean",
+      "background": "cloudscape/apricot-sky",
+      "statusIconStyle": "round-badge",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl",
+      "description": "An owl keeping watch in the night garden.",
+      "character": "forest-friends/owl",
+      "battery": "nature/forest-ring",
+      "background": "botanical/night-garden",
+      "statusIconStyle": "halo",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "autumn-hedgehog",
+      "name": "Autumn Hedgehog",
+      "description": "A hedgehog among maple leaves.",
+      "character": "forest-friends/hedgehog",
+      "battery": "nature/maple-leaf",
+      "background": "botanical/autumn-orchard",
+      "statusIconStyle": "soft",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "cabin-bear",
+      "name": "Cabin Bear",
+      "description": "A bear cub with redwood and bronze.",
+      "character": "forest-friends/bear-cub",
+      "battery": "nature/redwood",
+      "background": "metalworks/burnished-bronze",
+      "statusIconStyle": "square",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "river-otter",
+      "name": "River Otter",
+      "description": "An otter riding the northern surf.",
+      "character": "forest-friends/otter",
+      "battery": "nature/river-pebble",
+      "background": "ocean-tide/northern-surf",
+      "statusIconStyle": "track"
+    },
+    {
+      "id": "coral-reef",
+      "name": "Coral Reef",
+      "description": "An octopus at home on the reef.",
+      "character": "ocean-buddies/octopus",
+      "battery": "candy/peach-fizz",
+      "background": "ocean-tide/coral-reef",
+      "statusIconStyle": "round-badge",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "shark-week",
+      "name": "Shark Week",
+      "description": "A shark cruising through the blue hour.",
+      "character": "ocean-buddies/shark",
+      "battery": "metallic/titanium",
+      "background": "ocean-tide/blue-hour",
+      "statusIconStyle": "bold",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "jelly-glow",
+      "name": "Jelly Glow",
+      "description": "A glowing jellyfish in a violet orbit.",
+      "character": "ocean-buddies/jellyfish",
+      "battery": "neon-glow/afterglow",
+      "background": "night-sky/violet-orbit",
+      "statusIconStyle": "duotone",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "highland-hills",
+      "name": "Highland Hills",
+      "description": "A highland cow in a pixel meadow.",
+      "character": "farm-friends/highland-cow",
+      "battery": "nature/meadow",
+      "background": "pixel-worlds/pocket-meadow",
+      "statusIconStyle": "classic",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "pink-piglet",
+      "name": "Pink Piglet",
+      "description": "A piglet with strawberry chews and peach rings.",
+      "character": "farm-friends/piglet",
+      "battery": "candy/strawberry-chew",
+      "background": "candy-shop/peach-rings",
+      "statusIconStyle": "soft-tile",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "tiger-stripes",
+      "name": "Tiger Stripes",
+      "description": "Bold stripes on an amber grid.",
+      "character": "jungle-pals/tiger",
+      "battery": "patterns/diagonal-stripe",
+      "background": "geometry/amber-grid",
+      "statusIconStyle": "bold",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "tropical-toucan",
+      "name": "Tropical Toucan",
+      "description": "A toucan riding the tropical wake.",
+      "character": "jungle-pals/toucan",
+      "battery": "candy/melon-pop",
+      "background": "ocean-tide/tropical-wake",
+      "statusIconStyle": "round-badge",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "sloth-mode",
+      "name": "Sloth Mode",
+      "description": "A sleepy sloth on matcha milk.",
+      "character": "jungle-pals/sloth",
+      "battery": "emoji-faces/sleepy",
+      "background": "soft-gradients/matcha-milk",
+      "statusIconStyle": "mini"
+    },
+    {
+      "id": "tree-frog",
+      "name": "Tree Frog",
+      "description": "A tree frog among mint sprigs.",
+      "character": "jungle-pals/tree-frog",
+      "battery": "nature/lake-moss",
+      "background": "botanical/mint-sprigs",
+      "statusIconStyle": "corners"
+    },
+    {
+      "id": "pixel-raptor",
+      "name": "Pixel Raptor",
+      "description": "A raptor facing the boss level.",
+      "character": "prehistoric/velociraptor",
+      "battery": "pixel-arcade/boss-meter",
+      "background": "pixel-worlds/bit-garden",
+      "statusIconStyle": "pixel",
+      "clockFont": "Mono"
+    },
+    {
+      "id": "ice-age",
+      "name": "Ice Age",
+      "description": "A mammoth under a chalky daybreak.",
+      "character": "prehistoric/mammoth",
+      "battery": "monochrome/chalk-block",
+      "background": "cloudscape/blue-daybreak",
+      "statusIconStyle": "wide",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "dragon-forge",
+      "name": "Dragon Forge",
+      "description": "A dragon powering up on copper plate.",
+      "character": "fantasy-folk/dragon",
+      "battery": "energy/power-surge",
+      "background": "metalworks/copper-plate",
+      "statusIconStyle": "diamond",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "wizard-tower",
+      "name": "Wizard Tower",
+      "description": "A wizard under the northern lights.",
+      "character": "fantasy-folk/wizard",
+      "battery": "cosmic/nebula",
+      "background": "night-sky/north-lights",
+      "statusIconStyle": "halo",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "mermaid-cove",
+      "name": "Mermaid Cove",
+      "description": "A mermaid in a jade tide.",
+      "character": "fantasy-folk/mermaid",
+      "battery": "candy/blue-raspberry",
+      "background": "ocean-tide/jade-tide",
+      "statusIconStyle": "soft",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "rainbow-pop",
+      "name": "Rainbow Pop",
+      "description": "A rainbow with confetti everywhere.",
+      "character": "weather-buddies/rainbow",
+      "battery": "patterns/confetti",
+      "background": "candy-shop/vanilla-confetti",
+      "statusIconStyle": "soft-tile",
       "clockFont": "Grotesk"
     }
   ]
