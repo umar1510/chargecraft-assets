@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "release": "v001",
   "packDirectory": "releases/{release}/{kind}/{packId}",
   "packFile": "pack.json",
   "coverFile": "cover.webp",
+  "themesFile": "themes.json",
   "layouts": {
     "static": {
       "image": "{itemId}.png"

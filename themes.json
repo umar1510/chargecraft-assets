@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "release": "v001",
+  "defaults": {
+    "statusIcons": ["wifi", "cellular-signal", "bluetooth", "charging"],
+    "clockFont": "System",
+    "textColor": "auto"
+  },
+  "themes": [
+    {
+      "id": "space-cadet",
+      "name": "Space Cadet",
+      "description": "Starry night with a little astronaut.",
+      "character": "robots-space/astronaut",
+      "battery": "cosmic/orbit",
+      "background": "night-sky/indigo-stars",
+      "statusIconStyle": "halo",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "ocean-day",
+      "name": "Ocean Day",
+      "description": "Sea glass, tide pools and a clownfish.",
+      "character": "ocean-buddies/clownfish",
+      "battery": "nature/tide-pool",
+      "background": "ocean-tide/sea-glass",
+      "statusIconStyle": "soft"
+    },
+    {
+      "id": "deep-blue",
+      "name": "Deep Blue",
+      "description": "A calm whale in the deep current.",
+      "character": "ocean-buddies/whale",
+      "battery": "neon-glow/ice-circuit",
+      "background": "ocean-tide/deep-current",
+      "statusIconStyle": "round-badge"
+    },
+    {
+      "id": "neon-ghost",
+      "name": "Neon Ghost",
+      "description": "Electric lime circuits after dark.",
+      "character": "little-monsters/ghost",
+      "battery": "neon-glow/electric-lime",
+      "background": "neon-circuit/lime-circuit",
+      "statusIconStyle": "duotone",
+      "clockFont": "Mono"
+    },
+    {
+      "id": "sugar-rush",
+      "name": "Sugar Rush",
+      "description": "Donuts, bubble gum and strawberry swirl.",
+      "character": "food-friends/donut",
+      "battery": "candy/bubble-gum",
+      "background": "candy-shop/strawberry-swirl",
+      "statusIconStyle": "soft-tile",
+      "clockFont": "Grotesk"
+    },
+    {
+      "id": "forest-walk",
+      "name": "Forest Walk",
+      "description": "A fox under the fern canopy.",
+      "character": "forest-friends/fox",
+      "battery": "nature/fern-frond",
+      "background": "botanical/fern-canopy",
+      "statusIconStyle": "soft",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "retro-arcade",
+      "name": "Retro Arcade",
+      "description": "Pixel sunset with a health bar battery.",
+      "character": "robots-space/box-bot",
+      "battery": "pixel-arcade/health-bar",
+      "background": "pixel-worlds/arcade-sunset",
+      "statusIconStyle": "pixel",
+      "clockFont": "Mono"
+    },
+    {
+      "id": "dino-park",
+      "name": "Dino Park",
+      "description": "A T. rex on warm terracotta.",
+      "character": "prehistoric/tyrannosaur",
+      "battery": "nature/desert-sand",
+      "background": "geometry/terracotta-tile",
+      "statusIconStyle": "bold",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "bamboo-grove",
+      "name": "Bamboo Grove",
+      "description": "Red panda, bamboo and eucalyptus.",
+      "character": "jungle-pals/red-panda",
+      "battery": "nature/bamboo",
+      "background": "botanical/eucalyptus",
+      "statusIconStyle": "round-badge"
+    },
+    {
+      "id": "cozy-cat",
+      "name": "Cozy Cat",
+      "description": "A happy cat on soft peach.",
+      "character": "pets/cat",
+      "battery": "emoji-faces/happy",
+      "background": "soft-gradients/peach-haze",
+      "statusIconStyle": "soft"
+    },
+    {
+      "id": "midnight-bat",
+      "name": "Midnight Bat",
+      "description": "Spooky and dark, with an obsidian battery.",
+      "character": "little-monsters/vampire-bat",
+      "battery": "monochrome/obsidian",
+      "background": "night-sky/lunar-ink",
+      "statusIconStyle": "inverse",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "rainy-day",
+      "name": "Rainy Day",
+      "description": "Quiet rain and frosty cells.",
+      "character": "weather-buddies/rain-cloud",
+      "battery": "monochrome/frost-cells",
+      "background": "cloudscape/quiet-rain",
+      "statusIconStyle": "classic"
+    },
+    {
+      "id": "steel-works",
+      "name": "Steel Works",
+      "description": "Graphite and brushed steel for a clean look.",
+      "character": "robots-space/service-droid",
+      "battery": "metallic/brushed-steel",
+      "background": "metalworks/graphite",
+      "statusIconStyle": "square",
+      "clockFont": "Condensed"
+    },
+    {
+      "id": "unicorn-dream",
+      "name": "Unicorn Dream",
+      "description": "Cotton candy skies and a unicorn.",
+      "character": "fantasy-folk/unicorn",
+      "battery": "candy/candy-floss",
+      "background": "cloudscape/cotton-sunset",
+      "statusIconStyle": "halo",
+      "clockFont": "Serif"
+    },
+    {
+      "id": "farm-morning",
+      "name": "Farm Morning",
+      "description": "A chick, sunflowers and golden light.",
+      "character": "farm-friends/chick",
+      "battery": "nature/sunflower",
+      "background": "cloudscape/golden-morning",
+      "statusIconStyle": "classic"
+    },
+    {
+      "id": "power-mode",
+      "name": "Power Mode",
+      "description": "Storm bolts and lime flashes.",
+      "character": "weather-buddies/storm-bolt",
+      "battery": "energy/lime-flash",
+      "background": "geometry/midnight-angles",
+      "statusIconStyle": "bold",
+      "clockFont": "Grotesk"
+    }
+  ]
+}
