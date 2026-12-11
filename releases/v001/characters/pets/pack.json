@@ -82,6 +82,46 @@
     {
       "id": "sugar-glider",
       "name": "Sugar Glider"
+    },
+    {
+      "id": "corgi",
+      "name": "Corgi"
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund"
+    },
+    {
+      "id": "duckling",
+      "name": "Duckling"
+    },
+    {
+      "id": "goldfish",
+      "name": "Goldfish"
+    },
+    {
+      "id": "hedgehog",
+      "name": "Hedgehog"
+    },
+    {
+      "id": "hermit-crab",
+      "name": "Hermit Crab"
+    },
+    {
+      "id": "jumping-spider",
+      "name": "Jumping Spider"
+    },
+    {
+      "id": "lop-rabbit",
+      "name": "Lop Rabbit"
+    },
+    {
+      "id": "pigeon",
+      "name": "Pigeon"
+    },
+    {
+      "id": "tortoise",
+      "name": "Tortoise"
     }
   ]
 }

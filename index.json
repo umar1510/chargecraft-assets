@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 4,
   "release": "v001",
   "packDirectory": "releases/{release}/{kind}/{packId}",
   "packFile": "pack.json",
@@ -11,7 +11,7 @@
       "image": "{itemId}.png"
     },
     "battery-deciles": {
-      "image": "{itemId}/{stateFile}",
+      "image": "{itemId}/themed/{stateFile}",
       "stateFiles": {
         "0": "zero.png",
         "10": "ten.png",
@@ -46,7 +46,7 @@
       "kind": "characters",
       "id": "pets",
       "name": "Pets",
-      "count": 20
+      "count": 30
     },
     {
       "kind": "characters",
