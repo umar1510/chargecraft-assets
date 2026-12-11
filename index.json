@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "release": "v001",
   "packDirectory": "releases/{release}/{kind}/{packId}",
   "packFile": "pack.json",
@@ -52,7 +52,7 @@
       "kind": "characters",
       "id": "little-monsters",
       "name": "Little Monsters",
-      "count": 20
+      "count": 30
     },
     {
       "kind": "characters",

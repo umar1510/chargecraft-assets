@@ -82,6 +82,46 @@
     {
       "id": "vampire-bat",
       "name": "Vampire Bat"
+    },
+    {
+      "id": "moonling",
+      "name": "Moonling"
+    },
+    {
+      "id": "lantern-lurk",
+      "name": "Lantern Lurk"
+    },
+    {
+      "id": "bubble-beast",
+      "name": "Bubble Beast"
+    },
+    {
+      "id": "teacup-troll",
+      "name": "Teacup Troll"
+    },
+    {
+      "id": "kite-spook",
+      "name": "Kite Spook"
+    },
+    {
+      "id": "jelly-juggler",
+      "name": "Jelly Juggler"
+    },
+    {
+      "id": "cloud-grump",
+      "name": "Cloud Grump"
+    },
+    {
+      "id": "toast-mimic",
+      "name": "Toast Mimic"
+    },
+    {
+      "id": "sock-goblin",
+      "name": "Sock Goblin"
+    },
+    {
+      "id": "sprout-ogre",
+      "name": "Sprout Ogre"
     }
   ]
 }
